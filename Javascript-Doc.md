@@ -54,4 +54,6 @@
 
 ```javascript
     // Variables Incorrectas
+    var 1variable;
+    var variable_4, 123var;
 ```
