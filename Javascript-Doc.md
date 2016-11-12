@@ -45,11 +45,11 @@
 
 ```javascript
     // Variables Correctas
-	var _variable1;
-	var otraVariable;
-	var Mi_variable_custom;
-        var $_mivar;
-        var $otraVar;
+    var _variable1;
+    var otraVariable;
+    var Mi_variable_custom;
+    var $_mivar;
+    var $otraVar;
 ```
 
 ```javascript
