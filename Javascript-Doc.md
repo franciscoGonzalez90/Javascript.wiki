@@ -57,3 +57,14 @@
     var 1variable;
     var variable_4, 123var;
 ```
+
+**Numbers**
+
+> NaN es un valor numerico que no puede ser comparado con otro valor ni con el 
+> mismo, si no que con la funcion isNaN(valor_a_evaluar).
+
+> Infinity es el valor que se utiliza para reprensentar valores mas grandes 
+> que 1.79769313486231570e+308.
+
+> Number tiene metodos como la libreria Math.floor(valor_a_evaluar) que es utilizado 
+> para convertir numeros en interger.
