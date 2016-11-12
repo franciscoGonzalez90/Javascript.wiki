@@ -7,3 +7,9 @@
 ```javascript
 	var that = this;
 ```
+
+>  Cuando se utiliza expresiones regulares se debe utilizar "//" para comentar.
+
+```javascript
+	//var rm=/a*/.match('s'); 
+```
