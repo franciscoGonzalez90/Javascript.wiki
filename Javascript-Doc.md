@@ -66,5 +66,5 @@
 > Infinity es el valor que se utiliza para reprensentar valores mas grandes 
 > que 1.79769313486231570e+308.
 
-> Number tiene metodos como la libreria Math.floor(valor_a_evaluar) que es utilizado 
-> para convertir numeros en interger.
+> Number tiene metodos como la libreria Math.floor(valor_a_evaluar) que es 
+> utilizado para convertir numeros en interger.
