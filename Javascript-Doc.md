@@ -37,3 +37,12 @@
 	while with
 	undefined NaN Infinity
 ```
+
+> Los nombres de variables o atributos solo deben ser usados por bloques, parametros,
+> nombres de propiedades, operadores y etiquetas.
+
+```javascript
+	var _variable1;
+	var otraVariable;
+	var Mi_variable_custom;
+```
