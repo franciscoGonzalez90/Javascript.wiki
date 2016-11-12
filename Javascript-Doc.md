@@ -44,12 +44,12 @@
 > Las variables que no estan permitidas son las que comienzan con un numero
 
 ```javascript
-        // Variables Correctas
+    // Variables Correctas
 	var _variable1;
 	var otraVariable;
 	var Mi_variable_custom;
 ```
 
 ```javascript
-        // Variables Incorrectas
+    // Variables Incorrectas
 ```
