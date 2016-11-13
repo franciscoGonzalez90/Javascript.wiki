@@ -40,8 +40,10 @@
 
 > Los nombres de variables o atributos solo deben ser usados por bloques, parametros,
 > nombres de propiedades, operadores y etiquetas.
+
 > Solo deben estar formados por letras, números y los simbolos dolar($) y guion bajo(_).
-> Las variables que no estan permitidas son las que comienzan con un numero
+
+> Las variables que no estan permitidas son las que comienzan con un numero.
 
 ```javascript
     // Variables Correctas
