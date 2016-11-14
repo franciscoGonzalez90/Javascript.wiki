@@ -623,9 +623,12 @@
 
 ***Invocation Constructor Pattern***
 
-> Javascript es un lenguaje con herencia prototipada (prototype)
+> Javascript es un lenguaje con herencia prototipada (prototype).
+
 > Esto significa que puede heredar propiedades directamente desde otros objetos.
+
 > Por convencion siempre la primera letra del constructor va en mayuscula.
+
 > Se define el constructor, se pasa el constructor del objeto al constructor del
 > nuevo objeto que es instanciado con la palabra new. 
 
@@ -654,4 +657,30 @@
 
     var p = new Persona();
     p.mostrarNombre(); //imprime 'José'
+```
+
+***Invocation Apply and Call Pattern***
+
+ > El metodos apply nos permite construir arrays de argumentos en la invocacion de una funcion
+ > Esto nos permite elegir el valor de this, el metodo apply toma 2 parametros,
+ > el primer valor es el valor que podria tener this en ese momento
+ > el segundo es un array con parametros.
+
+ > El parametro this hace referencia al objeto en el cual se desea aplicar el contexto.
+
+```javascript
+    var array = [3, 4];
+    var sum = add.apply(null, array);
+    document.writeln("<br>" + sum);
+
+    var otroObj = {
+        nombre: "cristina"
+    };
+
+    var otroObjec = {
+        nombre: "Chola"
+    };
+
+    p.mostrarNombre.apply(otroObj);
+    p.mostrarNombre.apply(otroObjec);
 ```
