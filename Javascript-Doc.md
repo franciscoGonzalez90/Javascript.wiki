@@ -594,11 +594,13 @@
     };
 
     // this tiene acceso a variables del objeto persona. 
-    //Puede obtenerlas y modificarlas.
+    // Puede obtenerlas y modificarlas.
     person.greet();
 ```
 
 ***Invocation Function Pattern***
+
+> La variable this referencia al scope global.
 
 ```javascript
     var value = 500; //Global variable
@@ -617,4 +619,39 @@
     }
 
     obj.increment(); //Method invocation pattern
+```
+
+***Invocation Constructor Pattern***
+
+> Javascript es un lenguaje con herencia prototipada (prototype)
+> Esto significa que puede heredar propiedades directamente desde otros objetos.
+> Por convencion siempre la primera letra del constructor va en mayuscula.
+> Se define el constructor, se pasa el constructor del objeto al constructor del
+> nuevo objeto que es instanciado con la palabra new. 
+
+```javascript
+
+    var Quo = function () {
+    this.status = "Osita";
+    this.status = "Osita"; };
+
+    Quo.prototype.get_status = function () {
+        return this.status;
+    };
+
+    var myQuo = new Quo("confundido");
+
+    document.writeln("<br>" + myQuo.get_status());
+
+    //otro ejemplo
+    var Persona = function () { // nuestro "constructor"
+        this.nombre = 'José';
+    };
+
+    Persona.prototype.mostrarNombre = function () {
+        console.log(this.nombre); //con this accedemos al constructor
+    };
+
+    var p = new Persona();
+    p.mostrarNombre(); //imprime 'José'
 ```
