@@ -316,7 +316,7 @@
     	console.log(typeof(3));
     	console.log(typeof('test'));
     	console.log(typeof(arr));
-    	console.log(typeof(arr[1])); //string 
+    	console.log(typeof(arr[1])); 
     	console.log(typeof({nombre:'francisco'}));
     	console.log(typeof(func));
     	console.log(typeof(NaN));
