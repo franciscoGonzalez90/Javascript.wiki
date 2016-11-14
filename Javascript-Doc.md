@@ -963,3 +963,21 @@
     console.log(modularpattern.add());    // return 2
     console.log(modularpattern.reset());  // return 0
 ```
+
+**Memoization**
+
+> Permite almacenar operaciones realizadas con anterioridad, para poder
+> minimizar el consumo de recursos.
+
+```javascript
+    var consultarNombre = function (name) {
+        consultarNombre._cache = consultarNombre._cache || {};
+
+        if (!consultarNombre._cache[name]) {
+            console.info("Nombre no guardado");
+            consultarNombre._cache[name] = name;
+        }
+
+        return consultarNombre._cache[name];
+    };
+```
