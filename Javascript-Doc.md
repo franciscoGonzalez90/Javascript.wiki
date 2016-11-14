@@ -818,10 +818,35 @@
     var hanoi = function (disc, src, aux, dst) {
         if (disc > 0) {
             hanoi(disc - 1, src, dst, aux);
-            document.writeln('<br>Mueve el disco ' + disc + ' desde ' + src + ' a ' + dst);
+            console.log('Mueve el disco ' + disc + ' desde ' + src + ' a ' + dst);
             hanoi(disc - 1, aux, src, dst);
         }
     };
 
     hanoi(3, 'Torre 1', 'Torre 2', 'Torre 3');
+```
+
+**Scope**
+
+> Scope en la programacion controla la visibilidad y el ciclo de vida  de variables y parametros.
+
+> Esto es un importante servicio para el programador, porque reduce la colicion de nombres y
+> provee la administracion de memoria.
+
+> Las variables definidas dentro de la funcion no son visibles fuera de la funcion.
+
+> La mejor forma de declarar las variables es definir al comiendo de tu programa.
+
+```javascript
+    var foo = function () {
+
+        var a = 35, b = 5; // scope de variables globales
+
+        var bar = function () {
+            var b = 7, c = 11; // scope de variables locales
+            return  a += b + c;
+        };
+
+        bar();
+    };
 ```
