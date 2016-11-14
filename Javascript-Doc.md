@@ -384,49 +384,48 @@
 > Se pueden conformar objetos anidados.
 
 ```javascript
-      	        //definicion de un objeto literal
-      			var empty_object={};
+    //definicion de un objeto literal
+    var empty_object={};
       
-      			var stooge={
-      				"first-name":"jerome",
-      				"last-name": "Howard"
-      			};
+    var stooge={
+      	"first-name":"jerome",
+      	"last-name": "Howard"
+    };
       
-      			console.log("Valor obtenido con []: "+stooge["first-name"]);
-      			console.log(stooge["third-name"]);
+    console.log("Valor obtenido con []: "+stooge["first-name"]);
+    console.log(stooge["third-name"]);
       
       
-      			var persona4 = {
-      		    	/* definiendo propiedades */
-      		    	nombre : "adan",
-      		    	edad   : 33,
-      		   		 /* método simple */
-      			    comer  : function(){
-      			        return this.nombre + " esta comiendo.<br>";
-      		    	},
-      
-      		    	dormir:function(){
-      		    		document.writeln(this.nombre+" esta durmiendo<br>");
-      		    	}
-      			};
+    var persona4 = {
+        /* definiendo propiedades */
+        nombre : "adan",
+        edad   : 33,
+      	/* método simple */
+      	comer  : function(){
+            return this.nombre + " esta comiendo.<br>";
+      	},
+      	dormir:function(){
+            document.writeln(this.nombre+" esta durmiendo<br>");
+        }
+    };
       			
-      			/* accediendo al método comer de nuestro objeto literal persona */
-                document.writeln(persona4.comer());
-                persona4.dormir();
+    /* accediendo al método comer de nuestro objeto literal persona */
+    document.writeln(persona4.comer());
+    persona4.dormir();
                 
-                // Definicion de otro objeto Literal
-                var _obj_literal = {};
+    // Definicion de otro objeto Literal
+    var _obj_literal = {};
 
-                //objeto literal con valores
-                _obj_literal = {
-                    nombre: "francisco",
-                    apellido: "Gonzalez",
-                    direccion: {
-                        calle: "aerodromo bernardo ohiggins",
-                        numero: "s/n",
-                        depto: ""
-                    }
-                };
+    //objeto literal con valores
+     _obj_literal = {
+        nombre: "francisco",
+        apellido: "Gonzalez",
+        direccion: {
+            calle: "aerodromo bernardo ohiggins",
+            numero: "s/n",
+            depto: ""
+        }
+     };
 ```
 
            
