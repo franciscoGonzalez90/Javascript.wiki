@@ -850,3 +850,54 @@
         bar();
     };
 ```
+
+**Closures**
+
+> Los closures permiten el acceso a las variable y parametros dentro de una funcion,
+> con la excepcion de this y arguments.
+
+```javascript
+    var _myObj = function () {
+
+        var value = 0;
+
+        return {
+            increment: function (inc) {
+                value += typeof inc === 'number' ? inc : 1;
+            },
+            
+            getValue: function () {
+                return value;
+            }
+        };
+
+    }(); // El parentesis ejecuta la funcion automaticamente.
+```
+
+**Callbacks**
+
+> Los callbacks nos permite realizar peticiones asincronas.
+
+> Permiten realizar peticiones asincronas al servidor y obtener la respuesta.
+
+> El problema de las solicitudes sincronas sobre la red pueden dejar congelada la
+> peticion del cliente.
+
+> Si la red y el servidor es lento, la degradacion en las respuesta podria ser inaceptable.
+
+> Una mejor opcion es hacer una solicitud asincrona. 
+
+> Crer callbacks para obtener la respuesta del servidor.
+
+> Retorna una funcion asincrona inmediatamente sin bloquear al usuario.
+
+```javascript
+   function haceAlgo(miCallback){
+        //hago algo y llamo al callback avisando que terminé
+        miCallback('cualquier cosa');
+    }
+
+    haceAlgo(function(queHizo){
+        console.log('terminó de hacer ' + queHizo);
+    });
+```
