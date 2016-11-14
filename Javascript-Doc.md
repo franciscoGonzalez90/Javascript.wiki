@@ -133,7 +133,7 @@
 ```javascript
 	switch('hi')
 	{
-            case 'hi': console.log('say hi');
-            default: console.log('say bye');
+        case 'hi': console.log('say hi');
+        default: console.log('say bye');
 }
 ```
