@@ -525,6 +525,7 @@
 
 ```javascript
     var persona = new Function('alert("Hola que hace")');
+
     persona();
 ```
 
