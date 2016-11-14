@@ -219,6 +219,22 @@
          
         }catch(e)
         {
-        	console.log(e.message);
+        	console.log(e);
         };	
+```
+
+**Return**
+
+> Especifica el valor que va a ser retornado.
+
+> Si el valor return no esta especificado este se define por defecto como undefined.
+
+```javascript
+    	if(true)
+    	{
+    		console.log('antes del return');
+    		 return; 
+    	}
+        //esta funcion no se muestra debido a que se lanza un return
+    	console.log('despues del return');	
 ```
