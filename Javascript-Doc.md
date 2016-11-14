@@ -426,6 +426,75 @@
             depto: ""
         }
      };
+
+//diferentes formas de mostrar los datos de un objeto literal
+            document.writeln(_obj_literal.nombre + " " + _obj_literal["apellido"] + " " + _obj_literal["direccion"].calle);
+
+            document.writeln("<br>retornando un objeto que no existe: " + _obj_literal["edad"]);
+
+            document.writeln("<br>retornando un objeto que no existe y agregandole un valor por defecto: " + (_obj_literal["edad"] || "No existe"));
+
+            //capturando una excepcion typeError de una propiedad que no existe en el objeto literal
+            try {
+                document.writeln("<br>retornando un objeto que genera una excepcion typeError: " + _obj_literal.fechaNacimiento.dia);
+            } catch (err)
+            {
+                console.log(err.name + ": " + err.message);
+            }
+            ;
+
+            //modificando una propiedad
+            _obj_literal.nombre = "Francisco";
+            document.writeln("<br>El nuevo nombre es: " + _obj_literal["nombre"]);
+
+            //agregando un objeto que no existe
+            _obj_literal.direccion.edad = 25;
+            document.writeln("<br>El campo edad contiene: " + _obj_literal.direccion.edad + " años");
+
+            //creando un nuevo objeto y heredando los valores del objeto anterior prototype and delegation
+            var _otro_objeto = Object.create(_obj_literal); //objeto 1
+            var another_stooge = Object.create(_obj_literal); //objeto 2
+            _obj_literal.profesion = {"name": "informatico"};
+
+            console.log(_obj_literal.nombre);
+            console.log(_otro_objeto.nombre);
+
+            //inspeccionar un objeto para ver el tipo de sus prioridades
+            console.log(typeof _obj_literal.nombre);
+            console.log(typeof _obj_literal.direccion.edad);
+            console.log(typeof _obj_literal);
+            console.log(_obj_literal.hasOwnProperty('constructor')); //false
+            console.log(_obj_literal.direccion.hasOwnProperty('number')); //false
+
+            //recorrer un objeto literal
+            var name;
+            for (name in another_stooge) {
+                if (typeof another_stooge[name] !== 'function' && typeof another_stooge[name] !== 'object') {
+                    document.writeln('<br>' + name + ': ' + another_stooge[name]);
+                }
+
+                if (typeof another_stooge[name] == 'object') {
+                    document.writeln('<br>' + name.toUpperCase() + ': <br>{');
+                    for (subname in another_stooge[name]) {
+                        document.writeln("<br>&nbsp; " + subname + ": " + (another_stooge[name][subname] || "-"));
+                    }
+                    document.writeln("<br>}<br>");
+                }
+            }
+
+            //delete permite eliminar propiedades de un objeto, como tambien de la herencia o prototype
+            delete _otro_objeto.direccion.edad;
+            console.log(_otro_objeto);
+
+
+
+            // Disminucion de las variables globales(global abatement).
+            // Lo ideal es declarar una variable global, que sirve como contenedor para tu app.
+            // Permite tener codigo mas legible, ya que al tener esta estructura sabemos que existe un 
+            // contenedor de variables.
+            // reduce problemas de nombre con librerias externas o widgets al estar dentro de un contenedor.
+
+            var _variable_global = {};
 ```
 
            
