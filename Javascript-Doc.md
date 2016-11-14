@@ -94,3 +94,15 @@
     	console.log(("\u0041").length);
     	console.log("CAT".toLowerCase());	
 ```
+
+**Statments**
+
+> Cuando un statments esta dentro de una funcion este pasa a ser una variable privada.
+
+> Statments tienden a ser ejecutadas en orden desde arriba hacia abajo.
+
+> Las varibles deben estar definidas al comienzo, no en los bloques.
+
+```javascript
+		var variable = "asignacion";
+```
