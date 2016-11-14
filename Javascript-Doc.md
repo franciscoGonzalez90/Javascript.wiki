@@ -552,7 +552,7 @@
 
  > Una funcion dentro de otra tiene acceso a las variables y parametros de la funcion mas arriba.
 
- > Tambien tiene acceso una funcion a variables y parametros aunque esten anidadas.
+ > Tambien tiene acceso una funcion, variables y parametros aunque esten anidadas.
 
  > Una funcion objeto creada por una funcion literal tiene acceso al contexto superior, llamados closures.
 
