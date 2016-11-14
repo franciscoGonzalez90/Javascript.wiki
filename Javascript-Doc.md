@@ -497,7 +497,7 @@
     var _variable_global = {};
 ```
 
-** Functions **
+**Functions**
 
  > Funciones como Objeto
  > Las funciones son la parte fundamental de Javascript.
