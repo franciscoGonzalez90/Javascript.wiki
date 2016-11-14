@@ -794,3 +794,34 @@
     console.log("BETELGEUSE".minuscula());
     console.log("              BETELGEUSE                ".trim());
 ```
+
+**Recursion**
+
+> Recursion es cuando una funcion se llama asi misma, directa o indirectamente.
+
+> La recursion es una tecnica poderosa en las programacion en la cual un problema
+> es divido en subproblemas, cada uno con su forma trivial de resolverlo.
+
+> La torre de hanoi es un puzzle muy famoso.
+
+```javascript
+    function factorial(n) {
+        if (n == 1 || n == 0) {
+            return 1;
+        } else {
+            return n * factorial(n - 1);
+        }
+    }
+
+    console.log(factorial(3));
+
+    var hanoi = function (disc, src, aux, dst) {
+        if (disc > 0) {
+            hanoi(disc - 1, src, dst, aux);
+            document.writeln('<br>Mueve el disco ' + disc + ' desde ' + src + ' a ' + dst);
+            hanoi(disc - 1, aux, src, dst);
+        }
+    };
+
+    hanoi(3, 'Torre 1', 'Torre 2', 'Torre 3');
+```
