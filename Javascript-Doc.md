@@ -564,10 +564,10 @@
     main(2,2);
 ```
 
-***Invocation Method Pattern***
+**Tipos de Invocaciones**
 
 > Al invocar un funcion, esta suspende la ejecucion de la funcion actual y pasa el control a 
-> y los parametros a la nueva funcion.
+> los parametros de la nueva funcion.
 
 > Cada funcion recive almenos 2 parametros: this y arguments.
 
@@ -577,6 +577,9 @@
 > constructor invocation, apply invocation.
 
 > Estos se diferencian en como inicializan las variable this.
+
+
+***Invocation Method Pattern***
 
 > La variable this en la funcion greet tiene acceso al objeto persona,
 > a esto se le llamada method invocation pattern.
