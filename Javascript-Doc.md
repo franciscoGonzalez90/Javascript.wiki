@@ -107,7 +107,7 @@
 		var variable = "asignacion";
 ```
 
-**Statments - IF**
+**IF**
 
 > if(expression){block;}else{block;}
 
@@ -126,7 +126,7 @@
 		}
 ```
 
-**Statments - SWITCH**
+**SWITCH**
 
 >  switch(expression){case clause:statments;break; default: statments;}
 
