@@ -200,5 +200,25 @@
     }catch(err){
        console.log(err.message);
     }
+```
 
+**THROW**
+
+> Invoca una excepcion.
+
+> Si esta dentro de una clausula try se envia directamente al catch , el cual retorna una mensaje.
+
+> El objeto  que retorna entrega el name y el message property.
+
+```javascript
+    	var x=NaN;
+        
+        try
+        {
+         if(isNaN(x)) throw "Es NaN";
+         
+        }catch(e)
+        {
+        	console.log(e.message);
+        };	
 ```
