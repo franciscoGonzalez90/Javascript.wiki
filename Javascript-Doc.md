@@ -297,13 +297,12 @@
 
 **Expressions - typeof**
 
-> Los valores producidos por typeof son 'number', 'string', 'boolean' , 'undefined', 'function' y 'object'.
+> Los valores devueltos por typeof son 'number', 'string', 'boolean' , 'undefined', 'function' y 'object'.
 
 > Si el operando es un array o null, el resultado es un 'object' lo cual esta malo.
 
 > NaN lo marca como un valor number.
 
->  Los refinement son usados para especificar la propiedad o elemento de un objeto o array.
 
 ```javascript
     	var func=function()
