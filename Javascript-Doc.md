@@ -725,3 +725,72 @@
     console.log(sum(5,2,2));
 ```
 
+**Exceptions**
+
+> Javascript provee un mecanismo de lanzar excepciones desde una funcion.
+
+> El throw interrumpe la ejecucion de la funcion y lanza un objeto con un name y
+> message descriptivos del error.
+
+> El throw es capturado por el bloque try catch.
+
+```javascript
+    var lanzadorErrores = function (a, b) {
+        if (typeof a !== 'number' || typeof b !== 'number') {
+                throw {
+                    name: 'TypeError',
+                    message: 'solo se aceptan numeros'
+            };
+        }
+        return  a + b;
+    };
+
+    try{
+        console.log(lanzadorErrores("test", 3));
+    } catch (err) {
+        console.log(err.name + ": " + err.message);
+    }
+```
+
+**Augmenting Types**
+
+> Aumentar las funcionalidades de los tipos de Javascript.
+
+> Mejora la expresion del lenguaje.
+
+```javascript
+    Function.prototype.method = function (name, func) {
+        this.prototype[name] = func;
+        return this;
+    };
+    
+    // Metodo para verificar si hay otra funcion con el mismo nombre.
+    Function.prototype.method = function (name, func) {
+        if (!this.prototype[name]) {
+            this.prototype[name] = func;
+        } else {
+            console.log("la funcion ya existe");
+        }
+    };
+
+    Number.method('integer', function () {
+        return Math[this < 0 ? 'ceil' : 'floor'](this);
+    });
+
+    String.method('upper', function () {
+        return this.toUpperCase();
+    });
+
+    String.prototype.minuscula = function () {
+        return this.toLowerCase();
+    };
+
+    String.method('trim', function ( ) {
+        return this.replace(/^\s+|\s+$/g, '');
+    });
+    
+    console.log((-10 / 3).integer()); // -3
+    console.log("anime".upper());
+    console.log("BETELGEUSE".minuscula());
+    console.log("              BETELGEUSE                ".trim());
+```
