@@ -158,6 +158,7 @@
 
 ```javascript
     var obj=[{nombre:'francisco',apellido:'gonzalez'},{nombre:'cristina',apellido:'caro'}];
+    
     for (var i = 0; i < 5; i++)
     {
         console.log('for normal');
