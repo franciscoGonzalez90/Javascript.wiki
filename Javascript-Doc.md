@@ -593,7 +593,8 @@
         }
     };
 
-    // this tiene acceso a variables del objeto persona. Puede obtenerlas y modificarlas.
+    // this tiene acceso a variables del objeto persona. 
+    //Puede obtenerlas y modificarlas.
     person.greet();
 ```
 
