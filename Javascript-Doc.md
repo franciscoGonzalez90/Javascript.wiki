@@ -162,6 +162,7 @@
     {
         console.log('for normal');
     };
+
     for(o in  obj)
     {
         console.log(obj[o].nombre+' '+obj[o].apellido);
