@@ -191,7 +191,7 @@
 > fue lanzada por el bloque. 
 
 >catch define  una nueva variable que 
-> recibe el objeto excepcion.
+> recibe el objeto exception.
 
 ```javascript
     try
