@@ -137,3 +137,18 @@
         default: console.log('say bye');
     }
 ```
+
+**WHILE**
+
+> while(expression){statments;};
+
+> Si la expression es verdadera se ejecuta el statments, si es falso no se ejecuta.
+
+```javascript
+        var h=0;
+        			
+        while(h < 5){
+        console.log("while verdadero");
+        h++;
+        };
+```
