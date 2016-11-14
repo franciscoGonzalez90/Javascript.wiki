@@ -413,4 +413,20 @@
       			/* accediendo al método comer de nuestro objeto literal persona */
                 document.writeln(persona4.comer());
                 persona4.dormir();
+
+                var _obj_literal = {};
+
+                //objeto literal con valores
+                _obj_literal = {
+                    nombre: "francisco",
+                    apellido: "Gonzalez",
+                    direccion: {
+                        calle: "aerodromo bernardo ohiggins",
+                        numero: "s/n",
+                        depto: ""
+                    }
+                };
 ```
+
+           
+
