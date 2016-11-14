@@ -106,3 +106,22 @@
 ```javascript
 		var variable = "asignacion";
 ```
+
+**Statments - IF**
+
+> if(expression){block;}else{block;}
+
+> valores falsos: false, null, undefined, empty string(''), number 0 the number NaN.
+
+> valores verdaderos: include, true, the string 'false' and all objects.
+
+```javascript
+		if(true)
+		{
+		    console.log('its true');
+		}
+		else
+		{
+		    console.log('false');
+		}
+```
