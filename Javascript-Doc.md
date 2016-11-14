@@ -927,3 +927,39 @@
         console.log("mensaje despues de 2 segundos");
     },2000);
 ```
+
+**Module**
+
+> Usamos funciones y closures para hacer modulos.
+
+> Un modulo es una funcion u objeto que representa una interface pero que esconde
+> su estado e implementacion.
+
+> Usando funciones podemos crear modulos, con lo cual podemos eliminar las variables
+> globales, la cual es una muy mala practica.
+
+> Usar el patron module nos permite esconder informacion y tener buenas practicas,
+> ademas de encapsular aplicaciones.
+
+> Nos ayuda a crear objetos de manera segura.
+
+```javascript
+    var modularpattern = (function() {
+        // your module code goes here
+        var sum = 0 ;
+
+        return {
+            add:function() {
+                sum = sum + 1;
+                return sum;
+            },
+            reset:function() {
+                return sum = 0;    
+            }  
+        }   
+    }());
+    
+    console.log(modularpattern.add());    // return 1
+    console.log(modularpattern.add());    // return 2
+    console.log(modularpattern.reset());  // return 0
+```
