@@ -78,3 +78,19 @@
     	console.log(c);
     	console.log(Math.floor(2.2));
 ```
+
+**Strings**
+
+> Un string puede estar conformado por ''(comillas simples) o ""(comillas dobles).
+
+> El \(backslash) es un caracter de escape.
+
+> Una vez que un string esta hecho no se puede desarmar pero si se puede concatenar mas valores con el signo "+".
+
+> Concatenar palabras 'c'+'a'+'t' === 'cat'(TRUE).
+
+```javascript
+		console.log("\u0041");
+    	console.log(("\u0041").length);
+    	console.log("CAT".toLowerCase());	
+```
