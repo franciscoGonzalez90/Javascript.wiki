@@ -238,3 +238,27 @@
         //esta funcion no se muestra debido a que se lanza un return
     	console.log('despues del return');	
 ```
+
+**Delete**
+
+> Elimina una propiedad de un objeto.
+
+> Las variables no pueden ser borradas.
+
+```javascript
+    	 _objeto=[
+        	{nombre:'francisco',apellido:'gonzalez'},
+        	{nombre:'cristina',apellido:'caro'}
+        ];
+        
+        for(ob in _objeto)
+        {
+        	console.log(_objeto[ob].nombre);
+        }
+        
+        delete _objeto[0];
+        
+        for(ob in _objeto){
+        	console.log(_objeto[ob]);
+        }
+```
