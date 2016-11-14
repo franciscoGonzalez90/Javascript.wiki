@@ -497,5 +497,20 @@
     var _variable_global = {};
 ```
 
-           
+** Functions **
 
+ > Funciones como Objeto
+ > Las funciones son la parte fundamental de Javascript.
+ > Permite reutilizar, esconder y composiciones.
+ > Las funciones son usadas especificamente para el comportamiento de objetos.
+ > Cuando creamos funciones, creamos tambien otras propiedades como son el contexto y la implementacion
+ > del comportamiento de la funcion.
+ > Cada funcion de tipo objeto creada, esta linkeada a la propiedades de prototype.
+ > Este valor es un objeto con las propiedades de un constructor, el valor es la funcion.
+ > Las funciones puedes ser almacenadas en variables, objetos y arreglos.
+ > Las funciones pueden ser pasadas como argumentos en las funciones,ademas pueden ser retornadas
+ > desde otra funcion.
+ > Desde que las funciones son objetos, estas pueden tener metodos.
+ > Lo especial de las funciones esque puede ser invocadas.
+ > Funciones como literales
+ > Las funciones objetos son creadas como funciones literales
