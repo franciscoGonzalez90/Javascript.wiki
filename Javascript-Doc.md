@@ -669,18 +669,23 @@
  > El parametro this hace referencia al objeto en el cual se desea aplicar el contexto.
 
 ```javascript
-    var array = [3, 4];
-    var sum = add.apply(null, array);
-    document.writeln("<br>" + sum);
+    var valores = [3, 4];
 
-    var otroObj = {
-        nombre: "cristina"
+    var sumar = function (a,b){
+        return a+b;
     };
+    
+    console.log(sumar.apply(null,valores));
+    
+    // otro ejemplo
+    var obj = {
+        data:'Hello World'
+    }
 
-    var otroObjec = {
-        nombre: "Chola"
-    };
+    var displayData = function() {
+        console.info(this.data);
+    }
 
-    p.mostrarNombre.apply(otroObj);
-    p.mostrarNombre.apply(otroObjec);
+    displayData(); //undefined
+    displayData.apply(obj); //Hello World
 ```
