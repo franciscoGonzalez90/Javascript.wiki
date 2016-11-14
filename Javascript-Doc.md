@@ -523,23 +523,32 @@
 
  > Lo especial de las funciones esque puede ser invocadas.
 
- > Funciones como literales
- > Las funciones objetos son creadas como funciones literales
+ ***Funciones como literales***
+
  > Las funciones literales se componen de 4 partes:
+
  > La primera es la palabra reservada function.
+
  > La segunda es el nombre de la funcion, este nombre puede ser usado para llamarlos recursivamente
  > el nombre tambien puede ser usado por  debuggers y herramientas de desarrollo para identificarla.
+
  > Si la funcion no tiene nombre, es llamada anonymous.
+
  > La tercera son los parametros encerrados en parentesis, estas variables son declaradas para usarlas
  > dentro de la funcion.
+
  > El cuarto es el grupo de codigo encerrados entre {} llaves, las cuales son ejecutadas en la invocacion
  > de la funcion.
+
  > Una funcion puede aparecen donde una expression pueda ser utilizada.
+
  > Una funcion puede ser definida dentro de otra funcion.
+
  > Una funcion dentro de otra tiene acceso a las variables y parametros de la funcion mas arriba.
+
  > Tambien tiene acceso una funcion a variables y parametros aunque esten anidadas.
+
  > Una funcion objeto creada por una funcion literal tiene acceso al contexto superior, llamados closures.
- > Esto es el origen de un inmenso poder.
 
 ```javascript
     var add = function (a, b) {
