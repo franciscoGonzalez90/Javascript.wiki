@@ -321,3 +321,22 @@
     	console.log(typeof(func));
     	console.log(typeof(NaN));
 ```
+
+**Literals**
+
+> Los nombres de las propiedades puedes ser especificadas como nombre o strings.
+
+> Los nombres de las propiedades pueden ser conocidos en tiempo de compilacion.
+
+> Los valores de las propiedades son expresiones.
+
+> Los array literales son una forma conveniente de crear nuevos arrays.
+
+
+```javascript
+    	objetoLiteral={nombre:'francisco'};
+    	
+    	arrayLiteral=['hola','soy','francisco'];
+    	
+    	function funcionLiteral(){return 'hola'}	
+```
