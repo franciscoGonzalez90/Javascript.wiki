@@ -563,3 +563,34 @@
 
     main(2,2);
 ```
+
+***Invocation Method Pattern***
+
+> Al invocar un funcion, esta suspende la ejecucion de la funcion actual y pasa el control a 
+> y los parametros a la nueva funcion.
+
+> Cada funcion recive almenos 2 parametros: this y arguments.
+
+> This es muy importante en la OOP y este valor es determinado por el patron de invocacion.
+
+> Existen 4 tipos de invocacion en Javascript: Method Invocation, function invocation,
+> constructor invocation, apply invocation.
+
+> Estos se diferencian en como inicializan las variable this.
+
+> La variable this en la funcion greet tiene acceso al objeto persona,
+> a esto se le llamada method invocation pattern.
+
+```javascript
+    var person = {
+        name: "Calvin",
+        age: 25,
+        greet: function () {
+        console.log("My name is: " + this.name + ".");
+        }
+    };
+
+    // this tiene acceso a variables del objeto persona. Puede obtenerlas y modificarlas.
+    person.greet();
+
+```
