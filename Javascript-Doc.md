@@ -168,5 +168,4 @@
             {
             	console.log(obj[o].nombre+' '+obj[o].apellido);
             };
-           
 ```
