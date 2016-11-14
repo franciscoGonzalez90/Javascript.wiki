@@ -322,7 +322,7 @@
     	console.log(typeof(NaN));
 ```
 
-**Literals**
+**Objects Literals**
 
 > Los nombres de las propiedades puedes ser especificadas como nombre o strings.
 
@@ -339,4 +339,33 @@
     	arrayLiteral=['hola','soy','francisco'];
     	
     	function funcionLiteral(){return 'hola'}	
+```
+
+**Literals**
+
+> Los objetos en javascript son mutables.
+
+> En JS los arrays son objetos, las funciones son objetos, las expresiones regulares son objetos y los objetos son objetos.
+
+> Un objeto es un contendor de propiedades, definidos por una propiedad
+> nombre/valor, el nombre de una propiedad puede ser un string, incluyendo
+> un string vacio. La propiedad valor puede ser cualquier valor JS menos
+> undefined.
+
+> Los objetos en JS son sin clases. No existen restricciones en los
+> nombres de las propiedades de un objeto(clave/valor). Los objetos son
+> usados para organizar y coleccionar datos.
+
+> Los objetos puedes contener otros objetos, estos son formas faciles de representar arboles o grafos estructurales de datos.
+
+> JS incluye herencia por prototypes. el cual permite pasar las funcionalidades a otro objeto. 
+
+> Cuando esto es usado de forma correcta reduce el tiempo y el consumo de memoria.
+
+
+```javascript
+      	persona=[{nombre:"francisco"},{nombre:"cristina"}];
+      	personas={persona,otraPersona:persona};
+      	console.log(persona);
+      	console.log(personas);  
 ```
