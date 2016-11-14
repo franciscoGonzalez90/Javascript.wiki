@@ -262,3 +262,35 @@
         	console.log(_objeto[ob]);
         }
 ```
+
+**Expression**
+
+> Una expresion es un valor literal como un string o un number
+> o un valor incorporado (true, false, null, undefined, NaN, Infinity)
+> una invocacion precedida por new o delete, una expresion entre parentesis
+> , una expresion precedida por un operador de prefijo o una expresion seguida
+> por un ternario (?).
+
+```javascript
+    	foo={};
+        foo.bar=123;
+        console.log(foo);	
+```
+
+**Expressions - Order Precedence**
+
+> Los parentesis son alteradores de la precedencia.
+
+```javascript
+	/*
+				1.- . [] ()
+				2.- delete new typeof + - !
+				3.- * / %
+				4.- + -
+				5.- >= <= > <
+				6.- === !==
+				7.- &&
+				8.- ||
+				9.- ?:
+	*/
+```
