@@ -369,3 +369,48 @@
       	console.log(persona);
       	console.log(personas);  
 ```
+
+**Objetc Literals**
+
+> Proveen una conveniente notacion para crear nuevos objetos.
+
+> Un objeto literal esta conformado por un par de llaves {} teniendo
+> cero o más(name/value) datos.
+
+> (nombre/valor) El nombre puede tener o no comillas dobles, pero estas
+> ayudan a conformar nombres complejos como "first-name", al no tener
+> las comillas nos lanzaria un error de Sintaxis.
+
+> Se pueden conformar objetos anidados.
+
+```javascript
+      	        //definicion de un objeto literal
+      			var empty_object={};
+      
+      			var stooge={
+      				"first-name":"jerome",
+      				"last-name": "Howard"
+      			};
+      
+      			console.log("Valor obtenido con []: "+stooge["first-name"]);
+      			console.log(stooge["third-name"]);
+      
+      
+      			var persona4 = {
+      		    	/* definiendo propiedades */
+      		    	nombre : "adan",
+      		    	edad   : 33,
+      		   		 /* método simple */
+      			    comer  : function(){
+      			        return this.nombre + " esta comiendo.<br>";
+      		    	},
+      
+      		    	dormir:function(){
+      		    		document.writeln(this.nombre+" esta durmiendo<br>");
+      		    	}
+      			};
+      			
+      			/* accediendo al método comer de nuestro objeto literal persona */
+                document.writeln(persona4.comer());
+                persona4.dormir();
+```
