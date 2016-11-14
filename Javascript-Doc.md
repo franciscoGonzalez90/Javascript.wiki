@@ -146,9 +146,27 @@
 
 ```javascript
         var h=0;
-        			
         while(h < 5){
-        console.log("while verdadero");
-        h++;
+            console.log("while verdadero");
+            h++;
         };
+```
+
+**FOR**
+
+> Existen 2 tipos de for (for-forIn)
+
+```javascript
+			var obj=[{nombre:'francisco',apellido:'gonzalez'},{nombre:'cristina',apellido:'caro'}];
+			
+			for (var i = 0; i < 5; i++)
+			 {
+            	console.log('for normal');
+            };
+            
+            for(o in  obj)
+            {
+            	console.log(obj[o].nombre+' '+obj[o].apellido);
+            };
+           
 ```
