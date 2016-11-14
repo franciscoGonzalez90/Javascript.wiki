@@ -172,7 +172,7 @@
 
 **DO WHILE**
 
-> El bloque siempre es ejecuta al menos una vez.
+> El bloque siempre es ejecutado al menos una vez.
 
 ```javascript
     	var incrementos=0;
