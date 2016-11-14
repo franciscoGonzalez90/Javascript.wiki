@@ -282,17 +282,17 @@
 > Los parentesis son alteradores de la precedencia.
 
 ```javascript
-	/*
-				1.- . [] ()
-				2.- delete new typeof + - !
-				3.- * / %
-				4.- + -
-				5.- >= <= > <
-				6.- === !==
-				7.- &&
-				8.- ||
-				9.- ?:
-	*/
+    /*
+    1.- . [] ()
+    2.- delete new typeof + - !
+    3.- * / %
+    4.- + -
+    5.- >= <= > <
+    6.- === !==
+    7.- &&
+    8.- ||
+    9.- ?:
+    */
 ```
 
 **Expressions - typeof**
@@ -305,21 +305,21 @@
 
 
 ```javascript
-    	var func=function()
-    	{
-    		return 'funcion';
-    	};
+    var func=function()
+    {
+    	return 'funcion';
+    };
     
-    	arr=['nombre','francisco'];
+    arr=['nombre','francisco'];
     
-    	console.log(typeof(true));			
-    	console.log(typeof(3));
-    	console.log(typeof('test'));
-    	console.log(typeof(arr));
-    	console.log(typeof(arr[1])); 
-    	console.log(typeof({nombre:'francisco'}));
-    	console.log(typeof(func));
-    	console.log(typeof(NaN));
+    console.log(typeof(true));			
+    console.log(typeof(3));
+    console.log(typeof('test'));
+    console.log(typeof(arr));
+    console.log(typeof(arr[1])); 
+    console.log(typeof({nombre:'francisco'}));
+    console.log(typeof(func));
+    console.log(typeof(NaN));
 ```
 
 **Objects Literals**
@@ -334,11 +334,11 @@
 
 
 ```javascript
-    	objetoLiteral={nombre:'francisco'};
+    objetoLiteral={nombre:'francisco'};
     	
-    	arrayLiteral=['hola','soy','francisco'];
+    arrayLiteral=['hola','soy','francisco'];
     	
-    	function funcionLiteral(){return 'hola'}	
+    function funcionLiteral(){return 'hola'}	
 ```
 
 **Literals**
@@ -364,10 +364,10 @@
 
 
 ```javascript
-      	persona=[{nombre:"francisco"},{nombre:"cristina"}];
-      	personas={persona,otraPersona:persona};
-      	console.log(persona);
-      	console.log(personas);  
+    persona=[{nombre:"francisco"},{nombre:"cristina"}];
+    personas={persona,otraPersona:persona};
+    console.log(persona);
+    console.log(personas);  
 ```
 
 **Objetc Literals**
