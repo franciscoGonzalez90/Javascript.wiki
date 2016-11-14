@@ -521,7 +521,12 @@
 
  > Desde que las funciones son objetos, estas pueden tener metodos.
 
- > Lo especial de las funciones esque puede ser invocadas.
+ > Lo especial de las funciones es que puede ser invocadas.
+
+```javascript
+    var persona = new Function('alert("Hola que hace")');
+    persona();
+```
 
  ***Funciones como literales***
 
@@ -551,7 +556,9 @@
  > Una funcion objeto creada por una funcion literal tiene acceso al contexto superior, llamados closures.
 
 ```javascript
-    var add = function (a, b) {
-        return a + b;
+    var main = function (a,b){
+        return a+b;
     }
+
+    main(2,2);
 ```
