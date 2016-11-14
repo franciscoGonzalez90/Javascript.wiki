@@ -227,6 +227,22 @@
 
 > Especifica el valor que va a ser retornado.
 
+> Cuando la funcion es invocada, este comienza por el primer bloque y termina con },
+> la cual cierra la funcion.
+
+> Esto causa que la funcion retorne parte del control del programa a la funcion invocada.
+
+> Return puede ser usada para retornar prontamente valores.
+
+> Cuando return es usado dentro del programa, este inmediatamente sale sin seguir
+> ejecutando ninguna instruccion.
+
+> Una funcion siempre retorna un valor.
+
+> Si el valor del return no es especificado, entonces  entrega undefined.
+
+> Si la funcion  fue invocado con el nuevo prefijo y si el valor del return no es un objeto, entonces this(el nuevo objeto) es retornado en su lugar.
+
 > Si el valor return no esta especificado este se define por defecto como undefined.
 
 ```javascript
@@ -661,7 +677,8 @@
 
 ***Invocation Apply and Call Pattern***
 
- > El metodos apply nos permite construir arrays de argumentos en la invocacion de una funcion
+ > El metodos apply nos permite construir arrays de argumentos en la invocacion de una funcion.
+
  > Esto nos permite elegir el valor de this, el metodo apply toma 2 parametros,
  > el primer valor es el valor que podria tener this en ese momento
  > el segundo es un array con parametros.
@@ -689,3 +706,22 @@
     displayData(); //undefined
     displayData.apply(obj); //Hello World
 ```
+
+**Arguments**
+
+ > Al invocar la funcion, se puede tener acceso a los argumentos de la funcion invocada.
+
+```javascript
+    var sum = function (){
+        var i, sum = 0;
+
+        for (var i = 0; i < arguments.length; i++) {
+            sum += arguments[i];
+        };
+
+        return sum;
+    };
+
+    console.log(sum(5,2,2));
+```
+
