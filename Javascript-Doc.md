@@ -294,3 +294,31 @@
 				9.- ?:
 	*/
 ```
+
+**Expressions - typeof**
+
+> Los valores producidos por typeof son 'number', 'string', 'boolean' , 'undefined', 'function' y 'object'.
+
+> Si el operando es un array o null, el resultado es un 'object' lo cual esta malo.
+
+> NaN lo marca como un valor number.
+
+>  Los refinement son usados para especificar la propiedad o elemento de un objeto o array.
+
+```javascript
+    	var func=function()
+    	{
+    		return 'funcion';
+    	};
+    
+    	arr=['nombre','francisco'];
+    
+    	console.log(typeof(true));			
+    	console.log(typeof(3));
+    	console.log(typeof('test'));
+    	console.log(typeof(arr));
+    	console.log(typeof(arr[1])); //string 
+    	console.log(typeof({nombre:'francisco'}));
+    	console.log(typeof(func));
+    	console.log(typeof(NaN));
+```
