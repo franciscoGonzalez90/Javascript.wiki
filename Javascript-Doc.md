@@ -131,9 +131,9 @@
 >  switch(expression){case clause:statments;break; default: statments;}
 
 ```javascript
-		switch('hi')
-		{
-        	case 'hi': console.log('say hi');
-        	default: console.log('say bye');
-            }
+	switch('hi')
+	{
+            case 'hi': console.log('say hi');
+            default: console.log('say bye');
+        }
 ```
