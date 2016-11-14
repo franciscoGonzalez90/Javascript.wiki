@@ -169,3 +169,16 @@
         console.log(obj[o].nombre+' '+obj[o].apellido);
     };
 ```
+
+**DO WHILE**
+
+> El bloque siempre es ejecuta al menos una vez.
+
+```javascript
+    	var incrementos=0;
+    	
+    	do{
+            incrementos++;	
+            console.log('do while');
+    	}while(incrementos < 5);
+```
