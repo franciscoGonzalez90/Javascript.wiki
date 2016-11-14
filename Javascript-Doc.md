@@ -900,4 +900,30 @@
     haceAlgo(function(queHizo){
         console.log('terminó de hacer ' + queHizo);
     });
+
+    // otro ejemplo
+    function myCallBack(callBack_1,callBack_2,callBack_3){
+        callBack_1("primer CallBack");
+        callBack_2("segundo CallBack");
+        callBack_3("tercer CallBack");
+    }
+
+    myCallBack(
+        function(var_1){
+            console.log(var_1);
+        },
+
+        function(var_2){
+            console.log(var_2);
+        },
+
+        function(var_3){
+            console.log(var_3);
+        }
+    );
+
+    // setTimeout es una funcion con callback
+    setTimeout(function(){
+        console.log("mensaje despues de 2 segundos");
+    },2000);
 ```
