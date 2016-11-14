@@ -413,7 +413,8 @@
       			/* accediendo al método comer de nuestro objeto literal persona */
                 document.writeln(persona4.comer());
                 persona4.dormir();
-
+                
+                // Definicion de otro objeto Literal
                 var _obj_literal = {};
 
                 //objeto literal con valores
