@@ -981,3 +981,5 @@
         return consultarNombre._cache[name];
     };
 ```
+
+http://whatpixel.com/best-symfony-php-books/
